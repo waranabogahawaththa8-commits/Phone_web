@@ -1,0 +1,4 @@
+.env
+reservations.db
+node_modules
+dist
